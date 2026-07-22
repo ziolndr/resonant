@@ -2,3 +2,8 @@
 *.log
 *.pid
 __pycache__/
+field/live_index/metadata.sqlite3
+field/live_index/metadata.sqlite3-shm
+field/live_index/metadata.sqlite3-wal
+field/live_index/vectors.f32
+field/live_index/norms.f32

@@ -1,4 +1,4 @@
 #!/bin/zsh
 set -euo pipefail
 cd "${0:A:h}"
-exec python3 server.py --port 8815
+exec "/Library/Frameworks/Python.framework/Versions/3.13/bin/python3" server.py --port 8815

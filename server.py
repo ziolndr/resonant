@@ -10,70 +10,48 @@ import os
 
 ROOT = Path(__file__).resolve().parent
 CONFIG = json.loads((ROOT / "vertical.json").read_text())
-BACKEND = os.environ.get(
-    "SUMMON_BACKEND_URL",
-    "http://127.0.0.1:8787",
+UPSTREAM = os.environ.get(
+    "RESONANT_FIELD_URL",
+    "http://127.0.0.1:8797",
 ).rstrip("/")
 
-TYPES = {
-    str(value).strip().lower()
-    for value in CONFIG.get("types", [])
-}
-SOURCES = [
-    str(value).strip().lower()
-    for value in CONFIG.get("sources", [])
-]
+def read_json(response):
+    value = json.load(response)
+    if not isinstance(value, dict):
+        raise RuntimeError("Upstream returned non-object JSON")
+    return value
 
-def clean(value: object) -> str:
-    return str(value or "").strip().lower()
+def get_manifest():
+    last_error = None
 
-def matches(row: dict) -> bool:
-    kind = clean(
-        row.get("type")
-        or row.get("object_type")
-        or row.get("format")
-        or row.get("record_type")
-        or (row.get("metadata") or {}).get("type")
-    )
-    source = clean(
-        row.get("source")
-        or row.get("provider")
-        or row.get("source_name")
-        or (row.get("metadata") or {}).get("source")
-    )
+    for route in (
+        "/field/v1/manifest",
+        "/api/manifest",
+        "/api/health",
+    ):
+        try:
+            with urlopen(
+                UPSTREAM + route,
+                timeout=20,
+            ) as response:
+                return read_json(response)
+        except Exception as error:
+            last_error = error
 
-    if kind in TYPES:
-        return True
-
-    return any(
-        wanted == source or wanted in source
-        for wanted in SOURCES
+    raise RuntimeError(
+        f"RESONANT upstream unavailable: {last_error!r}"
     )
 
-def universal_search(
-    text: str,
-    limit: int,
-    offset: int,
-) -> dict:
-    output: list[dict] = []
-    raw_offset = 0
-    field_count = 0
-    elapsed_ms = 0.0
+def post_search(body):
+    last_error = None
 
-    skipped = 0
-
-    for _ in range(14):
-        payload = json.dumps(
-            {
-                "text": text,
-                "k": 200,
-                "offset": raw_offset,
-            }
-        ).encode()
-
+    for route in (
+        "/field/v1/search",
+        "/api/search",
+    ):
         request = Request(
-            f"{BACKEND}/field/v1/search",
-            data=payload,
+            UPSTREAM + route,
+            data=json.dumps(body).encode(),
             headers={
                 "content-type": "application/json",
                 "accept": "application/json",
@@ -81,56 +59,41 @@ def universal_search(
             method="POST",
         )
 
-        with urlopen(request, timeout=180) as response:
-            data = json.load(response)
+        try:
+            with urlopen(
+                request,
+                timeout=240,
+            ) as response:
+                data = read_json(response)
 
-        rows = (
-            data.get("results")
-            or data.get("matches")
-            or data.get("items")
-            or []
-        )
+            rows = (
+                data.get("results")
+                or data.get("matches")
+                or data.get("items")
+                or []
+            )
 
-        field_count = int(
-            data.get("field_count")
-            or field_count
-            or 0
-        )
-        elapsed_ms += float(
-            data.get("elapsed_ms")
-            or 0
-        )
+            if isinstance(rows, list):
+                for row in rows:
+                    if isinstance(row, dict):
+                        row.setdefault("vertical", "resonant")
+                        row.setdefault(
+                            "renderer",
+                            "resonant-listing-v1",
+                        )
 
-        if not rows:
-            break
+                data["results"] = rows
+                data["count"] = len(rows)
+                data["vertical"] = "resonant"
+                data["product"] = "RESONANT"
+                data["upstream"] = UPSTREAM
+                return data
+        except Exception as error:
+            last_error = error
 
-        for row in rows:
-            if not isinstance(row, dict) or not matches(row):
-                continue
-
-            if skipped < offset:
-                skipped += 1
-                continue
-
-            output.append(row)
-
-            if len(output) >= limit:
-                break
-
-        if len(output) >= limit or len(rows) < 200:
-            break
-
-        raw_offset += len(rows)
-
-    return {
-        "query": text,
-        "vertical": CONFIG["slug"],
-        "product": CONFIG["name"],
-        "count": len(output),
-        "field_count": field_count,
-        "elapsed_ms": elapsed_ms,
-        "results": output,
-    }
+    raise RuntimeError(
+        f"RESONANT search unavailable: {last_error!r}"
+    )
 
 class Handler(SimpleHTTPRequestHandler):
     def __init__(self, *args, **kwargs):
@@ -140,13 +103,12 @@ class Handler(SimpleHTTPRequestHandler):
             **kwargs,
         )
 
-    def send_json(self, status: int, payload: object) -> None:
+    def send_json(self, status, payload):
         raw = json.dumps(
             payload,
             ensure_ascii=False,
             separators=(",", ":"),
         ).encode()
-
         self.send_response(status)
         self.send_header(
             "content-type",
@@ -156,14 +118,11 @@ class Handler(SimpleHTTPRequestHandler):
             "content-length",
             str(len(raw)),
         )
-        self.send_header(
-            "cache-control",
-            "no-store",
-        )
+        self.send_header("cache-control", "no-store")
         self.end_headers()
         self.wfile.write(raw)
 
-    def do_GET(self) -> None:
+    def do_GET(self):
         route = self.path.split("?", 1)[0]
 
         if route in {
@@ -172,41 +131,34 @@ class Handler(SimpleHTTPRequestHandler):
             "/api/health",
         }:
             try:
-                with urlopen(
-                    f"{BACKEND}/field/v1/manifest",
-                    timeout=20,
-                ) as response:
-                    universal = json.load(response)
-
+                upstream = get_manifest()
+                count = int(
+                    upstream.get("count")
+                    or upstream.get("field_count")
+                    or upstream.get("total")
+                    or upstream.get("records")
+                    or 0
+                )
                 self.send_json(
                     200,
                     {
                         "ok": True,
-                        "vertical": CONFIG["slug"],
-                        "product": CONFIG["name"],
+                        "schema_version": 2,
+                        "vertical": "resonant",
+                        "product": "RESONANT",
                         "domain": CONFIG["domain"],
-                        "renderer": CONFIG["renderer"],
-                        "types": CONFIG["types"],
-                        "source_names": CONFIG["sources"],
-                        "universal_count": int(
-                            universal.get("count")
-                            or 0
-                        ),
-                        "universal_units": int(
-                            universal.get("units")
-                            or 0
-                        ),
-                        "dimensions": int(
-                            universal.get("dim")
-                            or 72
-                        ),
+                        "renderer": "resonant-listing-v1",
+                        "count": count,
+                        "index": "resonant-upstream",
+                        "upstream": UPSTREAM,
+                        "upstream_manifest": upstream,
                     },
                 )
             except Exception as error:
                 self.send_json(
                     502,
                     {
-                        "error": "manifest unavailable",
+                        "error": "RESONANT upstream unavailable",
                         "detail": repr(error),
                     },
                 )
@@ -214,17 +166,14 @@ class Handler(SimpleHTTPRequestHandler):
 
         super().do_GET()
 
-    def do_POST(self) -> None:
+    def do_POST(self):
         route = self.path.split("?", 1)[0]
 
         if route not in {
             "/api/search",
             "/field/v1/search",
         }:
-            self.send_json(
-                404,
-                {"error": "not found"},
-            )
+            self.send_json(404, {"error": "not found"})
             return
 
         try:
@@ -232,80 +181,32 @@ class Handler(SimpleHTTPRequestHandler):
                 self.headers.get("content-length")
                 or 0
             )
-            payload = json.loads(
-                self.rfile.read(size)
-            )
-            text = str(
-                payload.get("text")
-                or payload.get("query")
-                or payload.get("q")
-                or ""
-            ).strip()
-
-            if not text:
-                raise ValueError(
-                    "text is required"
-                )
-
-            limit = max(
-                1,
-                min(
-                    100,
-                    int(
-                        payload.get("k")
-                        or payload.get("limit")
-                        or 24
-                    ),
-                ),
-            )
-
-            offset = max(
-                0,
-                int(payload.get("offset") or 0),
-            )
-
-            self.send_json(
-                200,
-                universal_search(
-                    text,
-                    limit,
-                    offset,
-                ),
-            )
+            body = json.loads(self.rfile.read(size))
+            self.send_json(200, post_search(body))
         except Exception as error:
             self.send_json(
-                500,
+                502,
                 {
-                    "error": "vertical search failed",
+                    "error": "RESONANT search failed",
                     "detail": repr(error),
                 },
             )
 
-def main() -> None:
+def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument(
-        "--port",
-        type=int,
-        default=8810,
-    )
-    parser.add_argument(
-        "--host",
-        default="127.0.0.1",
-    )
+    parser.add_argument("--port", type=int, required=True)
+    parser.add_argument("--host", default="127.0.0.1")
     args = parser.parse_args()
 
     server = ThreadingHTTPServer(
         (args.host, args.port),
         Handler,
     )
-
     print(
-        f"{CONFIG['name']} · "
-        f"http://{args.host}:{args.port} · "
-        f"backend {BACKEND}",
+        f"RESONANT · {UPSTREAM} · "
+        f"http://{args.host}:{args.port}",
         flush=True,
     )
-
     server.serve_forever()
 
 if __name__ == "__main__":

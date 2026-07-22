@@ -11,10 +11,8 @@
     "listing"
   ],
   "sources": [
-    "real-estate",
-    "real_estate",
-    "property",
-    "commerce"
+    "realestate",
+    "homeharvest"
   ],
   "tagline": "Find property by the life you are trying to live.",
   "placeholder": "Describe the home, place, light, neighborhood, or life.",
@@ -24,5 +22,6 @@
     "a property with character, privacy, and a real outdoor life"
   ],
   "accent": "#d8e6d4",
-  "renderer": "resonant-listing-v1"
+  "renderer": "resonant-listing-v1",
+  "upstream": "http://127.0.0.1:8797"
 }
