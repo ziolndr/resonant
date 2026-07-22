@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.actualgeneralintelligence.summon.connector.real-estate</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/Library/Frameworks/Python.framework/Versions/3.13/bin/python3</string>
+		<string>/Users/joeltroutii/Library/Application Support/SUMMON/real-estate-stream/bin/real_estate_stream.py</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>StartInterval</key>
+	<integer>900</integer>
+	<key>ThrottleInterval</key>
+	<integer>30</integer>
+	<key>ProcessType</key>
+	<string>Background</string>
+	<key>Nice</key>
+	<integer>10</integer>
+	<key>LowPriorityIO</key>
+	<true/>
+	<key>StandardOutPath</key>
+	<string>/Users/joeltroutii/Library/Logs/SUMMON/real-estate-stream/collector.log</string>
+	<key>StandardErrorPath</key>
+	<string>/Users/joeltroutii/Library/Logs/SUMMON/real-estate-stream/collector.error.log</string>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>ARBITER_PUBLIC_EMBED</key>
+		<string>https://api.arbiter.traut.ai/public/embed</string>
+		<key>ARBITER_EMBED_URL</key>
+		<string>http://127.0.0.1:8000/v1/embed</string>
+		<key>SUMMON_EMBED_ENDPOINT</key>
+		<string>https://api.arbiter.traut.ai/public/embed</string>
+		<key>SUMMON_FULL_THROTTLE</key>
+		<string>1</string>
+		<key>SUMMON_THROTTLE_MODE</key>
+		<string>full</string>
+		<key>SUMMON_INGEST_MODE</key>
+		<string>full</string>
+		<key>SUMMON_DAY_PERFORMANCE_MODE</key>
+		<string>0</string>
+		<key>EMBED_URL</key>
+		<string>http://127.0.0.1:8000/v1/embed</string>
+	</dict>
+</dict>
+</plist>

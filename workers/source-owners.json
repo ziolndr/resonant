@@ -1,0 +1,14 @@
+{
+  "papers": ["openalex", "openalex-api"],
+  "games": ["games", "rawg"],
+  "music": ["music", "musicbrainz"],
+  "books": ["books", "openlibrary"],
+  "films": ["entertainment", "multiformat", "films", "tmdb"],
+  "resonant": ["real-estate", "real_estate", "realestate", "homeharvest", "property"],
+  "law": ["legal", "law", "courtlistener", "patents"],
+  "markets": ["signals", "markets", "market", "trade-signals", "market-signals"],
+  "canon": ["scripture"],
+  "news": ["news"],
+  "scout": ["musicbrainz-artists"],
+  "_summon_only": ["web", "people", "commerce", "posts"]
+}

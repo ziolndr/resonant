@@ -1,28 +1,11 @@
 {
-  "version": 2,
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "cleanUrls": true,
   "rewrites": [
-    {
-      "source": "/field/v1/search",
-      "destination": "/api/search"
-    },
-    {
-      "source": "/field/v1/manifest",
-      "destination": "/api/manifest"
-    },
-    {
-      "source": "/api/health",
-      "destination": "/api/health"
-    }
-  ],
-  "headers": [
-    {
-      "source": "/(.*)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "no-store"
-        }
-      ]
-    }
+    {"source": "/field/v1/:path*", "destination": "https://resonant-api.actualgeneralintelligence.com/field/v1/:path*"},
+    {"source": "/api/search", "destination": "https://resonant-api.actualgeneralintelligence.com/field/v1/search"},
+    {"source": "/api/manifest", "destination": "https://resonant-api.actualgeneralintelligence.com/field/v1/manifest"},
+    {"source": "/api/health", "destination": "https://resonant-api.actualgeneralintelligence.com/field/health"}
   ]
 }

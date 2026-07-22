@@ -10,10 +10,7 @@
     "property",
     "listing"
   ],
-  "sources": [
-    "realestate",
-    "homeharvest"
-  ],
+  "sources": [],
   "tagline": "Find property by the life you are trying to live.",
   "placeholder": "Describe the home, place, light, neighborhood, or life.",
   "examples": [
@@ -23,5 +20,7 @@
   ],
   "accent": "#d8e6d4",
   "renderer": "resonant-listing-v1",
-  "upstream": "http://127.0.0.1:8797"
+  "upstream": "http://127.0.0.1:8797",
+  "mode": "external",
+  "field_dir": "/Users/joeltroutii/ARBITER_VERTICAL_FIELDS/resonant"
 }

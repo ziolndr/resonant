@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.actualgeneralintelligence.vertical.resonant.server</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/Library/Frameworks/Python.framework/Versions/3.13/bin/python3</string>
+		<string>/Users/joeltroutii/Library/Application Support/AGI/vertical-federation/bin/vertical_field_server.py</string>
+		<string>--slug</string>
+		<string>resonant</string>
+		<string>--field-root</string>
+		<string>/Users/joeltroutii/ARBITER_VERTICAL_FIELDS/resonant</string>
+		<string>--live-root</string>
+		<string>/Users/joeltroutii/ARBITER_VERTICAL_FIELDS/resonant/live_index</string>
+		<string>--assets-root</string>
+		<string>/Users/joeltroutii/Downloads/AGI_VERTICAL_PRODUCTS/resonant</string>
+		<string>--port</string>
+		<string>8815</string>
+		<string>--embed-primary</string>
+		<string>http://127.0.0.1:8000/v1/embed</string>
+		<string>--embed-fallback</string>
+		<string>https://api.arbiter.traut.ai/public/embed</string>
+		<string>--sync-interval</string>
+		<string>20</string>
+		<string>--upstream</string>
+		<string>http://127.0.0.1:8797</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>KeepAlive</key>
+	<true/>
+	<key>ThrottleInterval</key>
+	<integer>5</integer>
+	<key>ProcessType</key>
+	<string>Interactive</string>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>HOME</key>
+		<string>/Users/joeltroutii</string>
+		<key>PATH</key>
+		<string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+		<key>ARBITER_EMBED_URL</key>
+		<string>http://127.0.0.1:8000/v1/embed</string>
+	</dict>
+	<key>StandardOutPath</key>
+	<string>/Users/joeltroutii/Library/Logs/AGI/vertical-federation/resonant.server.log</string>
+	<key>StandardErrorPath</key>
+	<string>/Users/joeltroutii/Library/Logs/AGI/vertical-federation/resonant.server.error.log</string>
+</dict>
+</plist>
