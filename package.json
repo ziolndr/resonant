@@ -1,0 +1,9 @@
+{
+  "name": "agi-resonant",
+  "private": false,
+  "version": "1.0.0",
+  "description": "Find property by the life you are trying to live.",
+  "scripts": {
+    "dev": "python3 server.py --port 8815"
+  }
+}

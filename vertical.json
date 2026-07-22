@@ -1,0 +1,28 @@
+{
+  "slug": "resonant",
+  "name": "RESONANT",
+  "repo": "agi-resonant",
+  "domain": "resonant.actualgeneralintelligence.com",
+  "filter": "property",
+  "types": [
+    "real_estate_listing",
+    "real_estate",
+    "property",
+    "listing"
+  ],
+  "sources": [
+    "real-estate",
+    "real_estate",
+    "property",
+    "commerce"
+  ],
+  "tagline": "Find property by the life you are trying to live.",
+  "placeholder": "Describe the home, place, light, neighborhood, or life.",
+  "examples": [
+    "a quiet home with natural light and room to make things",
+    "something walkable near the water without feeling touristy",
+    "a property with character, privacy, and a real outdoor life"
+  ],
+  "accent": "#d8e6d4",
+  "renderer": "resonant-listing-v1"
+}

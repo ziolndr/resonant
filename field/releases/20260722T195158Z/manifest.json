@@ -1,0 +1,3820 @@
+{
+  "schema_version": 1,
+  "vertical": "resonant",
+  "product": "RESONANT",
+  "domain": "resonant.actualgeneralintelligence.com",
+  "renderer": "resonant-listing-v1",
+  "release_id": "20260722T195158Z",
+  "created_at": "2026-07-22T19:52:00.176867+00:00",
+  "measurement": {
+    "dimensions": 72,
+    "use_freq": true
+  },
+  "admission": {
+    "types": [
+      "real_estate_listing",
+      "real_estate",
+      "property",
+      "listing"
+    ],
+    "bridge_sources": [
+      "real-estate",
+      "real_estate",
+      "property",
+      "commerce"
+    ]
+  },
+  "count": 22859,
+  "units": 473,
+  "shards": [
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000001/manifest.json",
+      "count": 70,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T16:40:20.837128+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000002/manifest.json",
+      "count": 37,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T16:41:16.629554+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000003/manifest.json",
+      "count": 38,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T16:42:16.057765+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000004/manifest.json",
+      "count": 49,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T17:01:39.933841+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000005/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:16:22.506326+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000006/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:16:28.506143+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000007/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:16:34.501631+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000008/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:16:40.236737+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000009/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:16:45.218067+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000010/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:16:50.443783+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000011/manifest.json",
+      "count": 42,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:16:58.103170+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000012/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:17:04.458586+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000013/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:17:10.467719+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000014/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:17:16.294878+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000015/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:17:22.087579+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000016/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:17:28.070322+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000017/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:17:34.761059+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000018/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:17:41.801467+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000019/manifest.json",
+      "count": 42,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:17:49.542336+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000020/manifest.json",
+      "count": 42,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:17:57.089071+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000021/manifest.json",
+      "count": 42,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:18:05.002982+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000022/manifest.json",
+      "count": 29,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:18:12.284576+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000023/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:18:27.197483+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000024/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:18:37.392535+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000025/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:18:48.725012+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000026/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:19:03.083995+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000027/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:19:15.586208+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000028/manifest.json",
+      "count": 36,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:19:28.128184+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000029/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:19:38.258853+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000030/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:19:45.837063+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000031/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:19:54.275497+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000032/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:20:05.049923+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000033/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:20:17.124135+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000034/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:20:29.081627+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000035/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:20:39.373452+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000036/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:20:51.083462+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000037/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:21:01.459000+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000038/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:34:49.293145+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000039/manifest.json",
+      "count": 42,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:34:52.082955+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000040/manifest.json",
+      "count": 42,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:34:55.022629+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000041/manifest.json",
+      "count": 42,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:34:57.838138+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000042/manifest.json",
+      "count": 29,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:34:59.609538+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000043/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:35:02.484345+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000044/manifest.json",
+      "count": 36,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:35:05.331189+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000045/manifest.json",
+      "count": 35,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:35:07.725401+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000046/manifest.json",
+      "count": 38,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:35:10.313667+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000047/manifest.json",
+      "count": 38,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:35:13.082706+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000048/manifest.json",
+      "count": 34,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:37:04.701189+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000049/manifest.json",
+      "count": 52,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:46:12.283573+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000050/manifest.json",
+      "count": 55,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T18:56:05.280288+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000051/manifest.json",
+      "count": 45,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T19:05:57.627617+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000052/manifest.json",
+      "count": 41,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T19:16:36.224363+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000053/manifest.json",
+      "count": 48,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T19:26:28.805706+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000054/manifest.json",
+      "count": 41,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T19:36:21.054563+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000055/manifest.json",
+      "count": 46,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T19:46:14.692533+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000056/manifest.json",
+      "count": 30,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T19:56:08.696640+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000057/manifest.json",
+      "count": 70,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T20:06:48.073246+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000058/manifest.json",
+      "count": 70,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T20:16:44.079649+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000059/manifest.json",
+      "count": 61,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T20:26:39.884766+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000060/manifest.json",
+      "count": 66,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T20:36:34.288765+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000061/manifest.json",
+      "count": 73,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T20:46:33.392966+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000062/manifest.json",
+      "count": 64,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T20:57:13.371385+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000063/manifest.json",
+      "count": 59,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T21:06:21.308477+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000064/manifest.json",
+      "count": 73,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T21:16:59.813025+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000065/manifest.json",
+      "count": 65,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T21:26:52.643425+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000066/manifest.json",
+      "count": 51,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T21:36:45.369443+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000067/manifest.json",
+      "count": 36,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T21:46:39.110133+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000068/manifest.json",
+      "count": 38,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T21:56:30.788518+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000069/manifest.json",
+      "count": 49,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T22:07:07.931832+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000070/manifest.json",
+      "count": 49,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T22:16:59.993046+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000071/manifest.json",
+      "count": 49,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T22:26:51.813899+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000072/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T22:36:44.070646+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000073/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T22:46:36.506844+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000074/manifest.json",
+      "count": 49,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T22:57:14.154022+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000075/manifest.json",
+      "count": 46,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T23:07:05.750378+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000076/manifest.json",
+      "count": 46,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T23:16:57.563142+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000077/manifest.json",
+      "count": 46,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T23:26:51.500134+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000078/manifest.json",
+      "count": 46,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T23:37:28.826034+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000079/manifest.json",
+      "count": 46,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T23:47:20.790025+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000080/manifest.json",
+      "count": 46,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-16T23:57:12.658937+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000081/manifest.json",
+      "count": 48,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T00:07:04.909457+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000082/manifest.json",
+      "count": 49,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T00:16:57.749621+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000083/manifest.json",
+      "count": 49,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T00:27:35.409711+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000084/manifest.json",
+      "count": 49,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T00:37:29.695180+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000085/manifest.json",
+      "count": 48,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T00:47:21.814071+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000086/manifest.json",
+      "count": 48,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T00:57:13.621733+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000087/manifest.json",
+      "count": 48,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T01:07:05.603360+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000088/manifest.json",
+      "count": 48,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T01:17:43.999298+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000089/manifest.json",
+      "count": 48,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T01:27:37.368519+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000090/manifest.json",
+      "count": 48,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T01:37:29.226385+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000091/manifest.json",
+      "count": 48,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T01:47:21.122256+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000092/manifest.json",
+      "count": 49,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T01:57:13.310151+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000093/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T02:17:41.198879+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000094/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T02:27:33.520652+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000095/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T02:37:28.635534+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000096/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T02:47:20.972817+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000097/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T02:58:02.554033+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000098/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T03:07:55.469737+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000099/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T03:17:47.768533+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000100/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T03:28:02.439067+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000101/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T03:48:29.366720+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000102/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T03:58:22.585813+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000103/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T04:08:16.225426+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000104/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T04:18:09.436635+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000105/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T04:28:46.896397+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000106/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T04:38:40.857417+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000107/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T04:49:21.231848+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000108/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T04:58:28.507198+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000109/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T05:08:21.094855+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000110/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T05:18:59.354655+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000111/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T05:28:52.148176+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000112/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T05:38:48.727948+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000113/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T05:48:41.950867+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000114/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T05:58:34.649683+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000115/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T06:08:27.393949+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000116/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T06:19:04.461420+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000117/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T06:28:56.257768+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000118/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T06:38:47.708213+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000119/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T06:48:40.767582+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000120/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T06:59:18.211959+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000121/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T07:09:12.854357+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000122/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T07:19:06.358444+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000123/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T07:28:59.269024+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000124/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T07:38:51.033362+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000125/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T07:49:28.268713+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000126/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T07:59:22.582780+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000127/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T08:09:15.973408+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000128/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T08:19:08.485745+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000129/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T08:29:01.869536+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000130/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T08:38:54.665134+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000131/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T08:49:31.456054+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000132/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T08:59:22.743712+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000133/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T09:09:14.549779+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000134/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T09:19:07.480311+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000135/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T09:28:59.480362+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000136/manifest.json",
+      "count": 84,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T11:51:45.096972+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000137/manifest.json",
+      "count": 22,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T12:01:37.354353+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000138/manifest.json",
+      "count": 20,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T12:11:28.134536+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000139/manifest.json",
+      "count": 18,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T12:21:23.762964+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000140/manifest.json",
+      "count": 21,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T12:32:05.003739+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000141/manifest.json",
+      "count": 29,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T12:41:15.650047+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000142/manifest.json",
+      "count": 27,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T12:52:41.142047+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000143/manifest.json",
+      "count": 29,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T13:01:49.402021+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000144/manifest.json",
+      "count": 33,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T13:11:42.479094+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000145/manifest.json",
+      "count": 31,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T13:21:38.603687+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000146/manifest.json",
+      "count": 42,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T13:31:33.318357+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000147/manifest.json",
+      "count": 55,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T13:41:27.722622+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000148/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T13:52:08.582878+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000149/manifest.json",
+      "count": 51,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T14:02:02.818139+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000150/manifest.json",
+      "count": 46,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T14:11:56.604096+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000151/manifest.json",
+      "count": 44,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T14:21:49.550244+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000152/manifest.json",
+      "count": 35,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T14:31:42.312343+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000153/manifest.json",
+      "count": 39,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T14:42:21.029874+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000154/manifest.json",
+      "count": 42,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T14:52:14.312378+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000155/manifest.json",
+      "count": 34,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T15:02:07.411324+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000156/manifest.json",
+      "count": 33,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T15:11:59.979696+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000157/manifest.json",
+      "count": 36,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T15:21:54.312223+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000158/manifest.json",
+      "count": 46,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T15:32:32.841330+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000159/manifest.json",
+      "count": 63,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T15:42:28.191962+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000160/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T15:52:23.004648+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000161/manifest.json",
+      "count": 41,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T16:02:16.804199+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000162/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T16:12:09.601290+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000163/manifest.json",
+      "count": 37,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T16:22:02.497881+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000164/manifest.json",
+      "count": 45,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T16:32:40.951402+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000165/manifest.json",
+      "count": 49,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T16:42:34.935159+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000166/manifest.json",
+      "count": 54,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T16:52:28.664281+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000167/manifest.json",
+      "count": 51,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T17:02:21.724440+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000168/manifest.json",
+      "count": 44,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T17:12:59.910335+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000169/manifest.json",
+      "count": 41,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T17:22:53.048661+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000170/manifest.json",
+      "count": 40,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T17:32:46.043477+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000171/manifest.json",
+      "count": 42,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T17:42:39.325417+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000172/manifest.json",
+      "count": 51,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T17:52:33.083293+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000173/manifest.json",
+      "count": 39,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T18:03:10.976604+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000174/manifest.json",
+      "count": 43,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T18:13:05.368702+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000175/manifest.json",
+      "count": 38,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T18:22:58.042678+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000176/manifest.json",
+      "count": 39,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T18:32:52.357148+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000177/manifest.json",
+      "count": 45,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T18:42:48.083853+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000178/manifest.json",
+      "count": 45,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T18:53:28.128419+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000179/manifest.json",
+      "count": 45,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T19:03:21.665404+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000180/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T19:13:14.776191+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000181/manifest.json",
+      "count": 43,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T19:23:08.403762+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000182/manifest.json",
+      "count": 41,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T19:33:02.532178+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000183/manifest.json",
+      "count": 91,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T19:42:57.650695+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000184/manifest.json",
+      "count": 76,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T19:53:37.933822+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000185/manifest.json",
+      "count": 61,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T20:03:31.120234+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000186/manifest.json",
+      "count": 63,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T20:13:25.273781+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000187/manifest.json",
+      "count": 59,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T20:23:19.235720+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000188/manifest.json",
+      "count": 72,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T20:33:13.768081+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000189/manifest.json",
+      "count": 69,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T20:43:53.419392+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000190/manifest.json",
+      "count": 64,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T20:53:47.267287+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000191/manifest.json",
+      "count": 65,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T21:03:41.244533+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000192/manifest.json",
+      "count": 64,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T21:13:36.221158+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000193/manifest.json",
+      "count": 70,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T21:23:33.121741+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000194/manifest.json",
+      "count": 65,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T21:33:26.979054+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000195/manifest.json",
+      "count": 46,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T21:53:58.213000+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000196/manifest.json",
+      "count": 49,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T22:04:40.816269+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000197/manifest.json",
+      "count": 49,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T22:13:49.322212+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000198/manifest.json",
+      "count": 49,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T22:23:42.305456+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000199/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T22:34:21.082558+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000200/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T22:44:14.179795+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000201/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T22:54:07.724003+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000202/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T23:04:00.561193+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000203/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T23:13:54.062754+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000204/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T23:24:32.544023+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000205/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T23:34:25.676033+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000206/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T23:44:18.968824+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000207/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-17T23:54:12.093346+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000208/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T00:04:07.497716+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000209/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T00:14:00.203403+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000210/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T00:24:39.071102+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000211/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T00:34:33.253637+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000212/manifest.json",
+      "count": 46,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T00:44:26.797867+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000213/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T00:54:19.921153+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000214/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T01:04:12.871757+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000215/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T01:14:50.988509+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000216/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T01:24:44.935379+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000217/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T01:34:39.672479+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000218/manifest.json",
+      "count": 47,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T01:44:33.995117+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000219/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T01:54:28.998713+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000220/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T02:05:05.821345+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000221/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T02:14:57.895491+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000222/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T02:24:50.156481+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000223/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T02:34:47.058157+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000224/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T02:44:39.118870+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000225/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T02:55:16.001403+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000226/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T03:05:09.165213+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000227/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T03:15:22.963748+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000228/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T03:25:16.182822+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000229/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T03:35:10.002202+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000230/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T03:45:03.723704+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000231/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T03:54:55.446731+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000232/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T04:05:34.015590+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000233/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T04:15:30.242673+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000234/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T04:25:22.466362+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000235/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T04:35:14.582758+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000236/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T04:45:06.478963+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000237/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T04:55:46.048110+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000238/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T05:05:40.720555+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000239/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T05:15:35.588369+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000240/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T05:25:28.868099+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000241/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T05:35:25.227593+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000242/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T05:46:04.445534+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000243/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T05:55:58.252233+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000244/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T06:05:28.865696+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000245/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T06:15:56.093994+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000246/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T06:25:51.320839+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000247/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T06:35:43.873643+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000248/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:29:08.072346+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000249/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:52:40.044603+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000250/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:53:30.453214+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000251/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:54:20.045285+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000252/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:55:09.164662+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000253/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:55:58.301571+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000254/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:56:47.712607+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000255/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T07:57:38.043237+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000256/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T08:10:21.691318+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000257/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T08:26:21.866194+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000258/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T08:36:14.464567+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000259/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T08:46:11.838563+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000260/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T08:56:03.341804+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000261/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T09:06:46.147482+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000262/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T09:16:38.643627+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000263/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T09:26:32.913442+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000264/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T09:37:12.999664+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000265/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T09:46:21.406298+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000266/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T09:56:22.826655+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000267/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T10:07:28.638057+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000268/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T10:16:37.457807+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000269/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T10:26:48.442820+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000270/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T10:38:14.810235+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000271/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T10:46:36.926783+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000272/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T10:56:29.610144+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000273/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T11:07:08.163894+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000274/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T11:16:58.058135+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000275/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T11:26:50.683990+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000276/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T11:37:15.084852+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000277/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T11:46:52.576988+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000278/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T11:56:44.282479+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000279/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T12:06:59.423840+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000280/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T12:16:52.078636+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000281/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T12:17:43.814918+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000282/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T12:26:52.066007+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000283/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T12:36:45.775024+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000284/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T12:47:42.450434+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000285/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T13:07:30.119940+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000286/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T13:16:54.799930+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000287/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T13:27:32.129901+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000288/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T13:37:24.892317+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000289/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T13:47:51.201774+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000290/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T13:57:45.927158+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000291/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T14:07:06.009703+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000292/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T14:19:39.330680+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000293/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T14:27:15.444206+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000294/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T14:37:52.610458+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000295/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T14:47:47.133458+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000296/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T14:58:35.315002+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000297/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T15:07:51.693622+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000298/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T15:17:50.743994+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000299/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T15:28:00.756363+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000300/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T15:37:54.462306+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000301/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T15:48:09.148221+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000302/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T15:57:35.245212+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000303/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T16:08:27.942361+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000304/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T16:20:29.181812+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000305/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T16:29:12.157680+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000306/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T16:37:43.958593+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000307/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T16:47:42.774653+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000308/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-18T17:43:36.094127+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000309/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T07:26:49.401551+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000310/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T13:54:14.773742+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000311/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T15:02:00.774993+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000312/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T23:09:29.483891+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000313/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T23:12:57.725556+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000314/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T23:33:28.541010+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000315/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T23:36:43.702564+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000316/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T23:43:15.325811+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000317/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T23:45:05.922730+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000318/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-20T23:59:53.093261+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000319/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T00:16:06.991745+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000320/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T00:21:01.444790+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000321/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T00:29:26.397556+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000322/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T00:34:17.385702+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000323/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T00:37:11.957689+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000324/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T00:53:49.546248+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000325/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T01:01:35.088741+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000326/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T01:06:02.790640+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000327/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:02:23.528044+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000328/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:09:26.958122+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000329/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:13:34.465043+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000330/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:18:15.657280+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000331/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:23:47.260622+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000332/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:26:20.141930+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000333/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:27:54.597096+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000334/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:31:16.991715+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000335/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:34:53.153815+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000336/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:37:31.613103+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000337/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:38:24.220312+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000338/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:39:29.649540+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000339/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:40:30.539019+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000340/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:41:30.813513+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000341/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:43:00.125285+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000342/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:44:32.626961+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000343/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:45:49.024802+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000344/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:47:06.254540+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000345/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:48:07.905345+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000346/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:51:13.097284+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000347/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:52:37.826792+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000348/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:55:37.497481+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000349/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T08:56:47.437919+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000350/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:00:04.749476+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000351/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:01:00.108315+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000352/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:02:07.480314+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000353/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:03:36.697476+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000354/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:05:00.105505+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000355/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:06:22.043485+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000356/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:07:43.704240+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000357/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:08:42.468315+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000358/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:11:20.618424+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000359/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:13:10.202429+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000360/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:15:46.535858+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000361/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:17:17.056016+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000362/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:18:21.197895+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000363/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:19:49.722246+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000364/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:21:00.330360+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000365/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:22:11.449821+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000366/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:24:35.432210+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000367/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:25:27.332377+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000368/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:27:25.780956+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000369/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:28:43.649900+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000370/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:30:03.382053+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000371/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:31:24.403507+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000372/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:32:34.570329+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000373/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:33:40.469140+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000374/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:35:57.104889+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000375/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:37:15.615771+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000376/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:38:30.200984+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000377/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:41:03.468529+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000378/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:43:06.825376+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000379/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:45:04.818083+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000380/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:46:29.960313+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000381/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:47:24.262871+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000382/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:49:02.414137+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000383/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:51:10.415194+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000384/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:52:03.575185+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000385/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:55:26.995832+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000386/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:56:34.293151+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000387/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T09:59:15.468102+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000388/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:00:31.117245+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000389/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:03:02.868922+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000390/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:05:05.015884+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000391/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:05:57.577199+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000392/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:06:54.483896+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000393/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:08:30.801236+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000394/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:09:48.502744+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000395/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:11:58.208655+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000396/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:14:44.408673+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000397/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:15:50.882803+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000398/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:16:58.713559+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000399/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:18:56.862301+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000400/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:20:41.042077+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000401/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:21:37.704679+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000402/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:22:35.093707+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000403/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:24:25.361348+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000404/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:26:09.293115+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000405/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:27:17.610847+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000406/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:28:59.945770+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000407/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:30:38.950415+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000408/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:32:06.530508+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000409/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:33:01.509529+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000410/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:34:10.287119+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000411/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:35:24.425145+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000412/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:36:23.229976+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000413/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:39:58.819060+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000414/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:41:57.644220+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000415/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:43:09.206008+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000416/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:44:15.031987+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000417/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:45:39.518414+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000418/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:48:44.979283+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000419/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:49:41.307531+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000420/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:52:23.190362+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000421/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:53:53.593874+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000422/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:55:30.912480+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000423/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T10:57:02.971828+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000424/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:03:13.130431+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000425/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:04:21.568680+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000426/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:05:19.289576+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000427/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:06:27.424514+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000428/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:07:38.144661+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000429/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:09:29.741885+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000430/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:12:01.178929+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000431/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:13:12.161026+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000432/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:15:24.397820+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000433/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:16:36.551360+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000434/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:17:28.894705+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000435/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:19:22.581420+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000436/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:20:24.939610+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000437/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:21:33.692225+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000438/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:23:48.399466+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000439/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:24:39.034466+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000440/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:26:15.786352+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000441/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:28:36.146349+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000442/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:32:02.877962+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000443/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:33:04.711371+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000444/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:34:18.908647+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000445/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:35:29.130107+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000446/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:37:12.947750+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000447/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:40:34.563135+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000448/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:42:35.367436+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000449/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:43:52.534699+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000450/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:45:43.846162+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000451/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:48:16.583519+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000452/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:49:27.608325+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000453/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:51:44.973061+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000454/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:54:50.095988+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000455/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:56:11.311581+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000456/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:57:28.131094+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000457/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T11:59:23.963256+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000458/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:00:23.382645+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000459/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:01:34.463439+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000460/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:03:02.212469+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000461/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:05:20.548397+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000462/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:06:35.189440+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000463/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:07:59.739466+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000464/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:08:52.594811+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000465/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:10:04.524072+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000466/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:11:14.627370+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000467/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:12:27.857508+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000468/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:13:31.404586+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000469/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:14:33.929152+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000470/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:16:08.370576+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000471/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:17:36.075723+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000472/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:23:02.250487+00:00"
+    },
+    {
+      "source": "commerce",
+      "path": "/Users/joeltroutii/ARBITER_UNIVERSAL_FIELD/shards/commerce/shard-000473/manifest.json",
+      "count": 50,
+      "dim": 72,
+      "use_freq": true,
+      "created_at": "2026-07-21T12:24:32.342963+00:00"
+    }
+  ],
+  "universal_snapshot": {
+    "count": 2304804,
+    "units": 6438,
+    "updated_at": "2026-07-22T11:27:14+00:00"
+  }
+}

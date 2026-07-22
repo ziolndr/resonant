@@ -1,0 +1,28 @@
+{
+  "version": 2,
+  "rewrites": [
+    {
+      "source": "/field/v1/search",
+      "destination": "/api/search"
+    },
+    {
+      "source": "/field/v1/manifest",
+      "destination": "/api/manifest"
+    },
+    {
+      "source": "/api/health",
+      "destination": "/api/health"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        }
+      ]
+    }
+  ]
+}
